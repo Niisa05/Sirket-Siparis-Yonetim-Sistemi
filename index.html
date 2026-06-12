@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Şirket Sipariş Yönetim Sistemi</title>
+
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f2f4f8;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: #1e293b;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      margin-top: 0;
+      color: #1e293b;
+    }
+
+    p {
+      color: #555;
+    }
+
+    .buttons {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    button {
+      padding: 12px;
+      font-size: 16px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      background: #2563eb;
+      color: white;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #1d4ed8;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      color: #777;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>📦 Şirket Sipariş Yönetim Sistemi</h1>
+    <p>JavaScript İş Mantığı Uygulaması</p>
+  </header>
+
+  <main>
+
+    <div class="card">
+      <h2>Sistem Açıklaması</h2>
+      <p>
+        Bu sistemde ürünler, siparişler ve raporlamalar
+        <strong>sadece JavaScript</strong> kullanılarak yönetilmektedir.
+      </p>
+      <p>
+        Ekrandaki butonlar JavaScript fonksiyonlarını tetikler.
+        Sonuçları <strong>console</strong>, <strong>alert</strong> ve
+        <strong>prompt</strong> üzerinden görebilirsiniz.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>İşlemler</h2>
+
+      <div class="buttons">
+        <button onclick="urunleriListele()">📋 Ürünleri Listele</button>
+        <button onclick="siparisEkle()">➕ Sipariş Ekle</button>
+        <button onclick="siparisleriGoster()">🛒 Siparişleri Göster</button>
+        <button onclick="toplamHesapla()">💰 Toplam Hesapla</button>
+        <button onclick="pahaliUrunleriGoster()">📊 Pahalı Ürünler</button>
+        <button onclick="menu()">🧭 Menü Sistemi</button>
+      </div>
+    </div>
+
+   
+
+  </main>
+
+  <footer>
+    © 2026 | JavaScript Eğitim Projesi
+  </footer>
+
+  <!-- JavaScript dosyası -->
+  <script src="script.js"></script>
+
+</body>
+</html>
